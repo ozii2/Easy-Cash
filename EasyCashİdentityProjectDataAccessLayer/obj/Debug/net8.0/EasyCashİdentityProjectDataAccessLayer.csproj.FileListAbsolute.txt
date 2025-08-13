@@ -1,0 +1,17 @@
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectDataAccessLayer\bin\Debug\net8.0\EasyCashİdentityProjectDataAccessLayer.deps.json
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectDataAccessLayer\bin\Debug\net8.0\EasyCashİdentityProjectDataAccessLayer.runtimeconfig.json
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectDataAccessLayer\bin\Debug\net8.0\EasyCashİdentityProjectDataAccessLayer.dll
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectDataAccessLayer\bin\Debug\net8.0\EasyCashİdentityProjectDataAccessLayer.pdb
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectDataAccessLayer\bin\Debug\net8.0\EasyCashİdentityProjectEntityLayer.dll
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectDataAccessLayer\bin\Debug\net8.0\EasyCashİdentityProjectEntityLayer.pdb
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectDataAccessLayer\obj\Debug\net8.0\EasyCashİdentityProjectDataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectDataAccessLayer\obj\Debug\net8.0\EasyCashİdentityProjectDataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectDataAccessLayer\obj\Debug\net8.0\EasyCashİdentityProjectDataAccessLayer.AssemblyInfoInputs.cache
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectDataAccessLayer\obj\Debug\net8.0\EasyCashİdentityProjectDataAccessLayer.AssemblyInfo.cs
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectDataAccessLayer\obj\Debug\net8.0\EasyCashİdentityProjectDataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectDataAccessLayer\obj\Debug\net8.0\EasyCash.73B660F5.Up2Date
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectDataAccessLayer\obj\Debug\net8.0\EasyCashİdentityProjectDataAccessLayer.dll
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectDataAccessLayer\obj\Debug\net8.0\refint\EasyCashİdentityProjectDataAccessLayer.dll
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectDataAccessLayer\obj\Debug\net8.0\EasyCashİdentityProjectDataAccessLayer.pdb
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectDataAccessLayer\obj\Debug\net8.0\EasyCashİdentityProjectDataAccessLayer.genruntimeconfig.cache
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectDataAccessLayer\obj\Debug\net8.0\ref\EasyCashİdentityProjectDataAccessLayer.dll

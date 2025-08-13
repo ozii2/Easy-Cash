@@ -1,0 +1,14 @@
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectEntityLayer\bin\Debug\net8.0\EasyCashİdentityProjectEntityLayer.deps.json
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectEntityLayer\bin\Debug\net8.0\EasyCashİdentityProjectEntityLayer.runtimeconfig.json
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectEntityLayer\bin\Debug\net8.0\EasyCashİdentityProjectEntityLayer.dll
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectEntityLayer\bin\Debug\net8.0\EasyCashİdentityProjectEntityLayer.pdb
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectEntityLayer\obj\Debug\net8.0\EasyCashİdentityProjectEntityLayer.csproj.AssemblyReference.cache
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectEntityLayer\obj\Debug\net8.0\EasyCashİdentityProjectEntityLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectEntityLayer\obj\Debug\net8.0\EasyCashİdentityProjectEntityLayer.AssemblyInfoInputs.cache
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectEntityLayer\obj\Debug\net8.0\EasyCashİdentityProjectEntityLayer.AssemblyInfo.cs
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectEntityLayer\obj\Debug\net8.0\EasyCashİdentityProjectEntityLayer.csproj.CoreCompileInputs.cache
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectEntityLayer\obj\Debug\net8.0\EasyCashİdentityProjectEntityLayer.dll
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectEntityLayer\obj\Debug\net8.0\refint\EasyCashİdentityProjectEntityLayer.dll
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectEntityLayer\obj\Debug\net8.0\EasyCashİdentityProjectEntityLayer.pdb
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectEntityLayer\obj\Debug\net8.0\EasyCashİdentityProjectEntityLayer.genruntimeconfig.cache
+C:\Users\Dell\source\repos\EasyCashİdentityProject\EasyCashİdentityProjectEntityLayer\obj\Debug\net8.0\ref\EasyCashİdentityProjectEntityLayer.dll
