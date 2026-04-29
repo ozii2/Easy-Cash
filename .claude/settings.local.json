@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rtk ls *)",
+      "Bash(rtk tree *)",
+      "Bash(rtk grep *)",
+      "Bash(rtk find *)",
+      "Bash(xargs ls *)",
+      "Bash(rtk gain *)",
+      "Bash(rtk read *)",
+      "Bash(/mnt/c/Users/Dell/.dotnet/tools/dotnet-ef.exe database *)",
+      "Bash(/mnt/c/Users/Dell/.dotnet/tools/dotnet-ef.exe migrations *)",
+      "Bash(/mnt/c/Windows/System32/WindowsPowerShell/v1.0/powershell.exe -Command \"Get-Command sqlcmd 2>&1\")",
+      "Bash(/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/SQLCMD.EXE *)",
+      "Bash(/mnt/c/Windows/System32/WindowsPowerShell/v1.0/powershell.exe *)",
+      "Bash(python3 *)",
+      "Bash(rtk git *)",
+      "Bash(git init *)",
+      "Bash(git remote *)",
+      "Bash(echo \"Exit: $?\")",
+      "Bash('/mnt/c/Program Files/Git/bin/git.exe' -C C:/Users/Dell/Desktop/Easy-Cash-main init)",
+      "Bash('/mnt/c/Program Files/Git/bin/git.exe' -C C:/Users/Dell/Desktop/Easy-Cash-main remote add origin https://github.com/ozii2/Easy-Cash.git)",
+      "Bash('/mnt/c/Program Files/Git/bin/git.exe' -C C:/Users/Dell/Desktop/Easy-Cash-main remote set-url origin https://github.com/ozii2/Easy-Cash.git)",
+      "Bash('/mnt/c/Program Files/Git/bin/git.exe' -C C:/Users/Dell/Desktop/Easy-Cash-main add .)",
+      "Bash(echo \"Add exit: $?\")"
+    ]
+  }
+}

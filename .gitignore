@@ -1,0 +1,13 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.log
+
+## Secrets - appsettings içindeki credentials push edilmez
+## appsettings.json'u push ediyoruz ama şifreyi kaldır önce
+
+## Build
+publish/

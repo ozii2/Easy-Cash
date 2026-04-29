@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasyCashİdentityProjectEntityLayer", "EasyCashİdentityProjectEntityLayer\EasyCashİdentityProjectEntityLayer.csproj", "{F8B6CA49-BA14-4351-8FB3-A40B69C15863}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasyCashİdentityProjectDataAccessLayer", "EasyCashİdentityProjectDataAccessLayer\EasyCashİdentityProjectDataAccessLayer.csproj", "{DF02AB53-9DFB-4BDF-B9FD-27D5BD2D3732}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasyCashİdentityProjectBusinessLayer", "EasyCashİdentityProjectBusinessLayer\EasyCashİdentityProjectBusinessLayer.csproj", "{251BAD90-C7B3-4B4C-9442-1B43BB585741}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasyCashİdentityProjectDtoLayer", "EasyCashİdentityProjectDtoLayer\EasyCashİdentityProjectDtoLayer.csproj", "{CFA4AD28-8141-4229-A614-B92B535029D4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasyCashIdentityProjectPresentation", "EasyCashİdentityProjectPresentation\EasyCashIdentityProjectPresentation.csproj", "{FEDFF0D7-E042-4F76-867C-DC9CEA3DC1E8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F8B6CA49-BA14-4351-8FB3-A40B69C15863}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8B6CA49-BA14-4351-8FB3-A40B69C15863}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8B6CA49-BA14-4351-8FB3-A40B69C15863}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8B6CA49-BA14-4351-8FB3-A40B69C15863}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DF02AB53-9DFB-4BDF-B9FD-27D5BD2D3732}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF02AB53-9DFB-4BDF-B9FD-27D5BD2D3732}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF02AB53-9DFB-4BDF-B9FD-27D5BD2D3732}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF02AB53-9DFB-4BDF-B9FD-27D5BD2D3732}.Release|Any CPU.Build.0 = Release|Any CPU
+		{251BAD90-C7B3-4B4C-9442-1B43BB585741}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{251BAD90-C7B3-4B4C-9442-1B43BB585741}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{251BAD90-C7B3-4B4C-9442-1B43BB585741}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{251BAD90-C7B3-4B4C-9442-1B43BB585741}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CFA4AD28-8141-4229-A614-B92B535029D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CFA4AD28-8141-4229-A614-B92B535029D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CFA4AD28-8141-4229-A614-B92B535029D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CFA4AD28-8141-4229-A614-B92B535029D4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FEDFF0D7-E042-4F76-867C-DC9CEA3DC1E8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FEDFF0D7-E042-4F76-867C-DC9CEA3DC1E8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FEDFF0D7-E042-4F76-867C-DC9CEA3DC1E8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FEDFF0D7-E042-4F76-867C-DC9CEA3DC1E8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {006FC80A-AED6-43C7-A6A3-6058F5FA821C}
+	EndGlobalSection
+EndGlobal

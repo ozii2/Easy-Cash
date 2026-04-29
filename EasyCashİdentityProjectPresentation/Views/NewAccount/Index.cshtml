@@ -1,0 +1,53 @@
+@using EasyCashİdentityProjectDtoLayer.Dtos.CustomerAccountDtos
+@model CreateAccountDto
+@{
+    ViewData["Title"] = "Yeni Hesap Aç";
+    Layout = "~/Views/CustomerLayout/Index.cshtml";
+}
+
+<div class="right_col" role="main">
+    <div class="">
+        <div class="page-title">
+            <div class="title_left">
+                <h3>Yeni Hesap Aç</h3>
+            </div>
+        </div>
+        <div class="clearfix"></div>
+        <div class="row">
+            <div class="col-md-6 col-sm-12 col-xs-12">
+                <div class="x_panel">
+                    <div class="x_title">
+                        <h2>Yeni Banka Hesabı Oluştur</h2>
+                        <div class="clearfix"></div>
+                    </div>
+                    <div class="x_content">
+                        <form class="form-horizontal form-label-left" method="post" novalidate>
+                            @Html.AntiForgeryToken()
+                            <div asp-validation-summary="All" class="text-danger"></div>
+
+                            <div class="item form-group">
+                                <label class="control-label col-md-3 col-sm-3 col-xs-12">Para Birimi</label>
+                                <div class="col-md-6 col-sm-6 col-xs-12">
+                                    <select asp-for="Currency" class="form-control col-md-7 col-xs-12" required>
+                                        <option value="">-- Para Birimi Seçiniz --</option>
+                                        <option value="Türk Lirası">Türk Lirası (TL)</option>
+                                        <option value="Dolar">Dolar (USD)</option>
+                                        <option value="Euro">Euro (EUR)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="ln_solid"></div>
+                            <div class="form-group">
+                                <div class="col-md-6 col-md-offset-3">
+                                    <button type="button" class="btn btn-default" onclick="history.back()">İptal</button>
+                                    <button type="submit" class="btn btn-primary">Hesap Aç</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,63 @@
+@model List<EasyCashİdentityProjectEntityLayer.Concrete.CustomerAccount>
+@using EasyCashİdentityProjectDtoLayer.Dtos.CustomerAccountProcessDtos
+@{
+    ViewData["Title"] = "Para Çekme";
+    Layout = "~/Views/CustomerLayout/Index.cshtml";
+}
+
+<div class="right_col" role="main">
+    <div class="">
+        <div class="page-title">
+            <div class="title_left">
+                <h3>Para Çekme</h3>
+            </div>
+        </div>
+        <div class="clearfix"></div>
+        <div class="row">
+            <div class="col-md-6 col-sm-12 col-xs-12">
+                <div class="x_panel">
+                    <div class="x_title">
+                        <h2>Hesabınızdan Para Çekin</h2>
+                        <div class="clearfix"></div>
+                    </div>
+                    <div class="x_content">
+                        <form class="form-horizontal form-label-left" method="post" novalidate>
+                            @Html.AntiForgeryToken()
+                            <div asp-validation-summary="All" class="text-danger"></div>
+
+                            <div class="item form-group">
+                                <label class="control-label col-md-3 col-sm-3 col-xs-12">Hesap</label>
+                                <div class="col-md-6 col-sm-6 col-xs-12">
+                                    <select name="AccountId" class="form-control col-md-7 col-xs-12" required>
+                                        <option value="">-- Hesap Seçiniz --</option>
+                                        @foreach (var account in Model)
+                                        {
+                                            <option value="@account.CustomerAccountId">
+                                                @account.CustomerAccountCurrency — Bakiye: @account.CustomerAccountBalance.ToString("N2") ₺ (No: @account.CustomerAccountNumber)
+                                            </option>
+                                        }
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="item form-group">
+                                <label class="control-label col-md-3 col-sm-3 col-xs-12">Tutar</label>
+                                <div class="col-md-6 col-sm-6 col-xs-12">
+                                    <input type="number" name="Amount" min="0.01" step="0.01" class="form-control col-md-7 col-xs-12" placeholder="0.00" required>
+                                </div>
+                            </div>
+
+                            <div class="ln_solid"></div>
+                            <div class="form-group">
+                                <div class="col-md-6 col-md-offset-3">
+                                    <button type="button" class="btn btn-default" onclick="history.back()">İptal</button>
+                                    <button type="submit" class="btn btn-warning">Para Çek</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

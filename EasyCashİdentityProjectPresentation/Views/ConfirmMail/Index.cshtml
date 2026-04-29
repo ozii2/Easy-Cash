@@ -1,0 +1,26 @@
+﻿@model ConfirmMailViewModel
+@{
+    Layout = null;
+}
+<link href="~/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+<div>
+    <form method="post">
+        <div asp-validation-summary="All" class="text-danger"></div>
+        <br />
+        <div>
+            <label>Mail adresi:</label>
+            <input type="text" class="form-control" asp-for="Mail" value="@ViewBag.v" readonly />
+        </div>
+        <br>
+        <div>
+            <label>Enter the 6 digit code</label>
+            <input type="text" class="form-control" asp-for="ConfirmCode" />
+        </div>
+        <br />
+        <button type="submit" class="btn btn-primary">Activate Account</button>
+
+    </form>
+
+</div>
+

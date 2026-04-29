@@ -1,0 +1,57 @@
+@using EasyCashİdentityProjectDtoLayer.Dtos.ElectricBillDtos
+@{
+    ViewData["Title"] = "Elektrik Faturası Öde";
+    Layout = "~/Views/CustomerLayout/Index.cshtml";
+}
+
+<div class="right_col" role="main">
+    <div class="">
+        <div class="page-title">
+            <div class="title_left">
+                <h3>Elektrik Faturası Ödeme</h3>
+            </div>
+        </div>
+        <div class="clearfix"></div>
+        <div class="row">
+            <div class="col-md-6 col-sm-12 col-xs-12">
+                <div class="x_panel">
+                    <div class="x_title">
+                        <h2><i class="fa fa-bolt"></i> Fatura Öde <small>TL hesabınızdan otomatik tahsilat</small></h2>
+                        <div class="clearfix"></div>
+                    </div>
+                    <div class="x_content">
+                        @if (TempData["Success"] != null)
+                        {
+                            <div class="alert alert-success">@TempData["Success"]</div>
+                        }
+
+                        <form class="form-horizontal form-label-left" asp-action="PayBill" method="post">
+                            @Html.AntiForgeryToken()
+                            <div asp-validation-summary="All" class="text-danger"></div>
+
+                            <div class="item form-group">
+                                <label class="control-label col-md-4 col-sm-4 col-xs-12">Sözleşme Numarası</label>
+                                <div class="col-md-6 col-sm-6 col-xs-12">
+                                    <input type="text" name="ContractNumber" class="form-control col-md-7 col-xs-12"
+                                           placeholder="Elektrik sözleşme numaranızı giriniz" required>
+                                </div>
+                            </div>
+
+                            <div class="ln_solid"></div>
+                            <div class="form-group">
+                                <div class="col-md-6 col-md-offset-3">
+                                    <button type="button" class="btn btn-default" onclick="history.back()">İptal</button>
+                                    <button type="submit" class="btn btn-danger">Faturayı Öde</button>
+                                </div>
+                            </div>
+                        </form>
+
+                        <div class="alert alert-info mt-3">
+                            <strong>Bilgi:</strong> Fatura tutarı TL hesabınızdan otomatik olarak tahsil edilir. Ödeme sonrası işlem geçmişinizde görüntüleyebilirsiniz.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

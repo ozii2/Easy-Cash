@@ -1,0 +1,76 @@
+﻿
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/CustomerLayout/Index.cshtml";
+}
+
+<div class="right_col" role="main">
+    <div class="">
+        <div class="page-title">
+            <div class="title_left">
+                <h3>@DateTime.Now.ToShortDateString() - Döviz Kurları</h3>
+            </div>
+        </div>
+
+        <div class="clearfix"></div>
+
+        <div class="row">
+            <div class="col-md-12">
+                <div class="">
+                    <div class="x_content">
+                        <div class="row">
+                            <div class="animated flipInY col-lg-3 col-md-3 col-sm-6 col-xs-12">
+                                <div class="tile-stats">
+                                    <div class="icon">
+                                        <i class="fa fa-caret-square-o-right"></i>
+                                    </div>
+                                    <div class="count">@ViewBag.usdBuying</div>
+
+                                    <h3>Dolar - TL</h3>
+                                    <p>Güncel Dolar TL Kuru</p>
+                                </div>
+                            </div>
+                            <div class="animated flipInY col-lg-3 col-md-3 col-sm-6 col-xs-12">
+                                <div class="tile-stats">
+                                    <div class="icon">
+                                        <i class="fa fa-comments-o"></i>
+                                    </div>
+                                    <div class="count">@ViewBag.eurBuying</div>
+
+                                    <h3>Euro - TL</h3>
+                                    <p>Güncel Euro Tl Kuru</p>
+                                </div>
+                            </div>
+                            <div class="animated flipInY col-lg-3 col-md-3 col-sm-6 col-xs-12">
+                                <div class="tile-stats">
+                                    <div class="icon">
+                                        <i class="fa fa-sort-amount-desc"></i>
+                                    </div>
+                                    <div class="count">@ViewBag.sterlinBuying</div>
+
+                                    <h3>Sterlin - TL</h3>
+                                    <p>Güncel Sterlin TL Kuru</p>
+                                </div>
+                            </div>
+                            <div class="animated flipInY col-lg-3 col-md-3 col-sm-6 col-xs-12">
+                                <div class="tile-stats">
+                                    <div class="icon">
+                                        <i class="fa fa-check-square-o"></i>
+                                    </div>
+                                    <div class="count">@ViewBag.eurUsdRate</div>
+
+                                    <h3>Euro - Dolar</h3>
+                                    <p>GÜncel Euro Dolar Kuru</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<h2>Dolar - Türk Lirası: @ViewBag.usdBuying</h2>
+<h2>Euro - Türk Lirası: @ViewBag.eurBuying</h2>
+<h2>Sterlin - Türk Lirası: @ViewBag.sterlinBuying</h2>
+
